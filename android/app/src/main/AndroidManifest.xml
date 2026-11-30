@@ -13,7 +13,7 @@
         </intent>
     </queries>
     <application
-        android:label="interfacesnaturales"
+        android:label="Lista por voz"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

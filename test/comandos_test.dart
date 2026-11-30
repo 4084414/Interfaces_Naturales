@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:interfacesnaturales/comandos.dart';
+import 'package:lista_voz/comandos.dart';
 
 void main() {
   group('Pruebas del intérprete de comandos', () {

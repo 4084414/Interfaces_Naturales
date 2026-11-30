@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:interfacesnaturales/main.dart';
+import 'package:lista_voz/main.dart';
 
 void main() {
   testWidgets('El botón Añadir agrega un elemento a la lista', (
