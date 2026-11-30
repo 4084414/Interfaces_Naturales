@@ -423,9 +423,10 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
 
               const Divider(),
 
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-
+              Wrap(
+                alignment: WrapAlignment.spaceEvenly,
+                spacing: 8,
+                runSpacing: 8,
                 children: [
                   Tooltip(
                     message: 'Añadir un elemento',
@@ -466,6 +467,16 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
                       icon: const Icon(Icons.volume_up),
 
                       label: const Text('Leer'),
+                    ),
+                  ),
+                  Tooltip(
+                    message: 'Escuchar las instrucciones',
+                    child: ElevatedButton.icon(
+                      onPressed: () {
+                        _ejecutarOrdenTactil('Ayuda');
+                      },
+                      icon: const Icon(Icons.help_outline),
+                      label: const Text('Ayuda'),
                     ),
                   ),
                 ],

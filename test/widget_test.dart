@@ -11,4 +11,14 @@ void main() {
 
     expect(find.text('Elemento 1'), findsOneWidget);
   });
+
+  testWidgets('El botón Ayuda ejecuta la orden de ayuda', (
+    WidgetTester tester,
+  ) async {
+    await tester.pumpWidget(const MiAplicacion());
+    await tester.tap(find.text('Ayuda'));
+    await tester.pump();
+
+    expect(find.text('Última orden: ayuda'), findsOneWidget);
+  });
 }
